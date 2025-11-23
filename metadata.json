@@ -1,0 +1,5 @@
+{
+  "name": "AI Amazon Shopping Assistant",
+  "description": "An intelligent shopping assistant that suggests Amazon products based on your needs and usage context.",
+  "requestFramePermissions": []
+}
